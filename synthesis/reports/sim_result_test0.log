@@ -1,0 +1,15 @@
+INFO[TB]: Running Test: 0; CLASS: 564
+INFO[TB]: Output byte check: 1920 / 1920 (100.00%)
+INFO[TB]: Output word check: 240 / 240 (100.00%)
+INFO[TB]: Combined byte check: 3072 / 3072 (100.00%)
+INFO[TB]: Combined word check: 384 / 384 (100.00%)
+INFO[TB]: Outside-address check: Passed (0 unexpected addresses)
+INFO[TB]: Total tests: 1
+INFO[TB]: Output byte check 100%: 1 / 1
+INFO[TB]: Output word check 100%: 1 / 1
+INFO[TB]: Combined byte check 100%: 1 / 1
+INFO[TB]: Combined word check 100%: 1 / 1
+INFO[TB]: No outside addresses: 1 / 1
+INFO[TB]: Passed all enabled checks: 1 / 1
+INFO[TB]: Final Time Result: 31075 ns
+INFO[TB]: Final Cycle Result: 3107 cycles

@@ -1,0 +1,117 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'dut' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : dut
+Version: Y-2026.03
+Date   : Thu Nov 19 21:49:58 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: NangateOpenCellLibrary_PDKv1_2_v2008_10_slow_nldm
+Wire Load Model Mode: top
+
+  Startpoint: of/patch_q_reg[1][3][1]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: of/c2/c_reg[15]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  of/patch_q_reg[1][3][1]/CK (DFF_X1)                   0.0000 #   0.0000 r
+  of/patch_q_reg[1][3][1]/Q (DFF_X1)                    0.5950     0.5950 f
+  of/c2/mult_391_G4/a[1] (dut_DW_mult_tc_75)            0.0000     0.5950 f
+  of/c2/mult_391_G4/U421/Z (XOR2_X1)                    0.2913     0.8862 f
+  of/c2/mult_391_G4/U275/ZN (NAND2_X2)                  0.3160     1.2023 r
+  of/c2/mult_391_G4/U221/ZN (OAI22_X2)                  0.1820     1.3843 f
+  of/c2/mult_391_G4/U146/S (FA_X1)                      0.8656     2.2498 f
+  of/c2/mult_391_G4/U145/S (FA_X1)                      0.7753     3.0251 r
+  of/c2/mult_391_G4/U286/ZN (NAND2_X1)                  0.1078     3.1330 f
+  of/c2/mult_391_G4/U381/ZN (OAI21_X2)                  0.2497     3.3826 r
+  of/c2/mult_391_G4/U285/ZN (INV_X2)                    0.0863     3.4690 f
+  of/c2/mult_391_G4/U306/ZN (XNOR2_X2)                  0.2967     3.7657 f
+  of/c2/mult_391_G4/product[7] (dut_DW_mult_tc_75)      0.0000     3.7657 f
+  add_13_root_of/c2/add_404_S2/B[7] (dut_DW01_add_133)
+                                                        0.0000     3.7657 f
+  add_13_root_of/c2/add_404_S2/U177/ZN (NOR2_X2)        0.2272     3.9929 r
+  add_13_root_of/c2/add_404_S2/U239/ZN (OAI21_X2)       0.0996     4.0925 f
+  add_13_root_of/c2/add_404_S2/U238/ZN (AOI21_X2)       0.3004     4.3929 r
+  add_13_root_of/c2/add_404_S2/U207/ZN (OAI21_X2)       0.1408     4.5337 f
+  add_13_root_of/c2/add_404_S2/U173/Z (CLKBUF_X3)       0.2179     4.7516 f
+  add_13_root_of/c2/add_404_S2/U178/ZN (AOI21_X2)       0.1872     4.9388 r
+  add_13_root_of/c2/add_404_S2/U73/Z (XOR2_X2)          0.3860     5.3247 r
+  add_13_root_of/c2/add_404_S2/SUM[9] (dut_DW01_add_133)
+                                                        0.0000     5.3247 r
+  add_6_root_of/c2/add_404_S2/B[9] (dut_DW01_add_134)   0.0000     5.3247 r
+  add_6_root_of/c2/add_404_S2/U200/ZN (NOR2_X2)         0.1126     5.4374 f
+  add_6_root_of/c2/add_404_S2/U212/ZN (OAI21_X2)        0.3339     5.7713 r
+  add_6_root_of/c2/add_404_S2/U242/ZN (AOI21_X2)        0.1168     5.8881 f
+  add_6_root_of/c2/add_404_S2/U221/ZN (OAI21_X2)        0.2294     6.1175 r
+  add_6_root_of/c2/add_404_S2/U56/ZN (XNOR2_X2)         0.1164     6.2339 f
+  add_6_root_of/c2/add_404_S2/SUM[11] (dut_DW01_add_134)
+                                                        0.0000     6.2339 f
+  add_2_root_add_0_root_of/c2/add_404_S2/A[11] (dut_DW01_add_132)
+                                                        0.0000     6.2339 f
+  add_2_root_add_0_root_of/c2/add_404_S2/U226/ZN (NOR2_X2)
+                                                        0.1890     6.4230 r
+  add_2_root_add_0_root_of/c2/add_404_S2/U247/ZN (OAI21_X2)
+                                                        0.0996     6.5226 f
+  add_2_root_add_0_root_of/c2/add_404_S2/U192/ZN (AOI21_X2)
+                                                        0.3858     6.9084 r
+  add_2_root_add_0_root_of/c2/add_404_S2/U261/ZN (INV_X4)
+                                                        0.0598     6.9682 f
+  add_2_root_add_0_root_of/c2/add_404_S2/U243/ZN (AOI21_X2)
+                                                        0.1577     7.1259 r
+  add_2_root_add_0_root_of/c2/add_404_S2/U265/ZN (OAI21_X2)
+                                                        0.1505     7.2764 f
+  add_2_root_add_0_root_of/c2/add_404_S2/U52/ZN (XNOR2_X2)
+                                                        0.2576     7.5340 f
+  add_2_root_add_0_root_of/c2/add_404_S2/SUM[13] (dut_DW01_add_132)
+                                                        0.0000     7.5340 f
+  add_0_root_add_0_root_of/c2/add_404_S2/A[13] (dut_DW01_add_116)
+                                                        0.0000     7.5340 f
+  add_0_root_add_0_root_of/c2/add_404_S2/U197/ZN (NOR2_X2)
+                                                        0.1890     7.7230 r
+  add_0_root_add_0_root_of/c2/add_404_S2/U229/ZN (NOR2_X2)
+                                                        0.1138     7.8368 f
+  add_0_root_add_0_root_of/c2/add_404_S2/U228/ZN (INV_X2)
+                                                        0.0792     7.9159 r
+  add_0_root_add_0_root_of/c2/add_404_S2/U220/ZN (NOR2_X2)
+                                                        0.0443     7.9602 f
+  add_0_root_add_0_root_of/c2/add_404_S2/U218/ZN (AND2_X4)
+                                                        0.2326     8.1928 f
+  add_0_root_add_0_root_of/c2/add_404_S2/U191/ZN (NOR2_X4)
+                                                        0.0943     8.2871 r
+  add_0_root_add_0_root_of/c2/add_404_S2/U235/ZN (OAI21_X2)
+                                                        0.1106     8.3977 f
+  add_0_root_add_0_root_of/c2/add_404_S2/U36/ZN (XNOR2_X2)
+                                                        0.2467     8.6444 f
+  add_0_root_add_0_root_of/c2/add_404_S2/SUM[15] (dut_DW01_add_116)
+                                                        0.0000     8.6444 f
+  U218295/Z (MUX2_X2)                                   0.4758     9.1202 f
+  of/c2/c_reg[15]/D (DFF_X2)                            0.0000     9.1202 f
+  data arrival time                                                9.1202
+
+  clock clk (rise edge)                                 9.5000     9.5000
+  clock network delay (ideal)                           0.0000     9.5000
+  clock uncertainty                                    -0.0500     9.4500
+  of/c2/c_reg[15]/CK (DFF_X2)                           0.0000     9.4500 r
+  library setup time                                   -0.3298     9.1202
+  data required time                                               9.1202
+  --------------------------------------------------------------------------
+  data required time                                               9.1202
+  data arrival time                                               -9.1202
+  --------------------------------------------------------------------------
+  slack (MET)                                                      0.0000
+
+
+1

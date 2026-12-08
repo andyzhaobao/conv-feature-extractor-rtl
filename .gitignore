@@ -1,0 +1,32 @@
+# ---- Build / tool output ----
+build/
+work/
+transcript
+*.wlf
+*.vcd
+*.fsdb
+*.log
+!synthesis/reports/*.log
+*.ddc
+*.mr
+*.pvl
+*.syn
+*.svf
+alib-52/
+command.log
+default.svf
+
+# ---- Course-provided files (not redistributed) ----
+srcs/tb/
+srcs/cpp/
+inputs/
+outputs/
+*.tar.gz
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
